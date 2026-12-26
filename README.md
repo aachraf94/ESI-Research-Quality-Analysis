@@ -1,5 +1,9 @@
 # 📊 Institutional Research & Innovation Evaluation Analysis
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 ## 📝 Project Overview
 This project analyzes institutional research performance based on the AQUA evaluation framework. It integrates both quantitative data from `data.csv` and qualitative insights from `[AQUA] Rapport.pdf`.
 
@@ -75,20 +79,14 @@ jupyter notebook dataAnalysis.ipynb
 ### 3️⃣ Execute the notebook:
 Run all cells inside `dataAnalysis.ipynb` to generate results and visualizations.
 
-### 4️⃣ View outputs:
-Check the `visualizations/` folder for generated charts.
+The charts are displayed in the notebook.
 
 ---
 
-## 📄 Documentation Links
-- [LCSI Official Website](#)
-- [Evaluation Framework Documentation](#)
+## 👤 Author
 
----
+[Achraf Abdelkebir](https://github.com/aachraf94)
 
-## 👥 Maintainers
-- **[Achraf Abdelkebir]** | 📧 [la_abdelkebir@esi.dz]
+## 📜 License
 
-## 4️⃣ License
-This project is licensed under the **MIT License**.
-
+The code is under the [MIT](LICENSE) license. The report `[AQUA] Rapport.pdf` and its scores belong to their authors and are not covered by it.
